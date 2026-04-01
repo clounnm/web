@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clounnm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <!-- верх -->
+    <div class="top-text">
+        <p class="coming">coming soon...</p>
+        <h1 class="nick">clounnm</h1>
+    </div>
+
+    <!-- центр -->
+    <div class="pic">
+        <img src="pics/md.jpg" alt="image">
+    </div>
+
+    <!-- низ -->
+    <div class="socials">
+        <a href="https://t.me/+1so5ywMolt5iMGJi" target="_blank" class="btn">Telegram</a>
+        <a href="https://www.instagram.com/maxomkoo?igsh=MWdjYmwwZjIwMDZsMA%3D%3D&utm_source=qr" target="_blank" class="btn">Instagram</a>
+        <a href="https://www.tiktok.com/@maxomkoo?_r=1&_t=ZS-95BU4IuQE1Y" target="_blank" class="btn">TikTok</a>
+    </div>
+
+</main>
+
+<script>
+const img = document.querySelector('.pic img');
+
+img.addEventListener('click', () => {
+    img.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>

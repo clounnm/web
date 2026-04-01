@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Andale Mono", monospace;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+/* контейнер */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* верхний текст */
+.top-text {
+    text-align: center;
+}
+
+.coming {
+    font-size: 14px;
+    opacity: 0.5;
+    letter-spacing: 2px;
+}
+
+.nick {
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+/* картинка */
+.pic {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pic img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+/* hover (ПК) */
+.pic img:hover {
+    transform: scale(1.05);
+}
+
+/* клик */
+.pic img:active {
+    transform: scale(1.1);
+}
+
+/* фиксированное состояние после клика */
+.pic img.active {
+    transform: scale(1.15);
+}
+
+/* кнопки */
+.socials {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    text-decoration: none;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* лёгкий эффект */
+.btn:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* адаптив */
+@media (max-width: 500px) {
+    .nick {
+        font-size: 24px;
+    }
+
+    .pic img {
+        max-width: 280px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 8px 16px;
+    }
+}
